@@ -3,9 +3,9 @@
 #include "WiFi.h"
 
 // Pinbelegung, auf den Platine mit D25, D26 und D27 gekennzeichnet
-#define I2S_DOUT      25
-#define I2S_BCLK      27
-#define I2S_LRC       26
+#define I2S_LRCK      25 
+#define I2S_DOUT      26
+#define I2S_BCK       27
 
 // Name und Passwort des WLAN eintragen. Bei offenen Netzen (z. B. Freifunk) das Passwort leer lassen ("")
 const char* ssid = "WLAN-NAME_(SSID)"; 
@@ -40,7 +40,7 @@ void setup() {
   while (WiFi.status() != WL_CONNECTED) {delay(500); Serial.print("."); }
   Serial.println("connected");
 
-  audio.setPinout(I2S_BCLK, I2S_LRC, I2S_DOUT);
+  audio.setPinout(I2S_BCK, I2S_LRCK, I2S_DOUT);
   audio.setVolume(21);   // 0-21, am Radio dann nachregeln
   startStream();
 }
