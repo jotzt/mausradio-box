@@ -2,10 +2,10 @@
 #include "Audio.h"
 #include "WiFi.h"
 
-// Pinbelegung, auf den Platine mit D25, D26 und D27 gekennzeichnet
-#define I2S_LRCK      25 
-#define I2S_DOUT      26
-#define I2S_BCK       27
+// Pinbelegung, auf den Platine mit D2, D4 und D15 gekennzeichnet
+#define I2S_LRCK      2 
+#define I2S_DOUT      4 
+#define I2S_BCK       15 
 
 // Name und Passwort des WLAN eintragen. Bei offenen Netzen (z. B. Freifunk) das Passwort leer lassen ("")
 const char* ssid = "WLAN-NAME_(SSID)"; 
